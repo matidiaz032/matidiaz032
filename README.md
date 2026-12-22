@@ -1,16 +1,24 @@
-### Hi there I'm Matias Diaz 👋
+# Hi there, I'm Matías Díaz 👋
 
-<!--
-**matidiaz032/matidiaz032** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+**Backend Developer, PHP / Laravel** · Posadas, Argentina · Remote
 
-- 🔭 Currently, I'm working at iSUR Consultora as a Fullstack Developer, using PHP with the Yii2 framework and JQuery for the frontend.
-- 💻 Simultaneously, I'm actively engaged in freelance projects, exploring opportunities to contribute my skills in PHP, React.js, and Node.js.
-- 🌱 Actively improving my English proficiency and learning various tools to enhance my professional skills.
-- 👯 Open to collaboration on projects where my expertise in PHP or Javascript can be of value.
-- 🚀 Enthusiastic about learning new things and quick to adapt to new technologies.
-- 💼 Open to positions that align with my skill set and eager to contribute to innovative projects.
-- 🌐 Currently updating and enhancing my [portfolio](https://matidiaz032.github.io/), stay tuned for the improvements!
-- 📫 Reach me at: maty_032@hotmail.es or matiasdiazdev@gmail.com
-<!-- - 😄 Pronouns: ...
-- ⚡ Fun fact: ... -->
+I've worked with PHP in production since 2022: APIs, relational databases and the Linux servers they run on.
+At Kunn, I currently maintain PrestaShop stores, WordPress sites, Laravel dashboards and their servers.
+
+[Portfolio](https://matidiaz032.github.io/) · [LinkedIn](https://www.linkedin.com/in/matias-diaz/) · [Email](mailto:matiasdiazdev@gmail.com)
+
+## Stack
+
+![PHP, Laravel, MySQL, PostgreSQL, Linux, Debian, Docker, GitHub Actions, React and Next.js](https://skillicons.dev/icons?i=php,laravel,mysql,postgres,linux,debian,docker,githubactions,react,nextjs)
+
+## Projects
+
+- **[InvestDash](https://github.com/matidiaz032/investdash)**: personal finance dashboard built with Laravel 12 and React. Money stored as integers, idempotent imports and domain logic kept apart from the database, covered by tests.
+- **[Movie search](https://github.com/matidiaz032/Buscador-de-peliculas-online)**: React app tested with Vitest and Playwright. [Live demo](https://buscador-de-peliculas-online.vercel.app/)
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matidiaz032/matidiaz032/output/snake-dark.svg">
+  <img alt="Animation of my GitHub contributions" src="https://raw.githubusercontent.com/matidiaz032/matidiaz032/output/snake.svg">
+</picture>
